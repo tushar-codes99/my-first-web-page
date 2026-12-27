@@ -1,4 +1,4 @@
-# My First Web Page-Persinal Profile
+# My First Web Page-Personal Profile
 
 ## About the Project:
 This is my first prsonal profile webpage, created using HTML5 and CSS3. It includes my introduction , Profile image , Skills, and a contact form.
