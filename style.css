@@ -1,0 +1,120 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f5f5f5;
+}
+
+header {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background-color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: blue;
+    margin: 15px;
+    text-decoration: none;
+}
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+}
+
+h2 {
+    color: blue;
+}
+
+img {
+    width: 150px;
+    height: 150px;
+}
+
+input {
+    display: block;
+    width: 95%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+textarea {
+    display: block;
+    width: 95%;
+    height: 80px;
+    margin: 10px 0;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+
+footer{
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.Profile {
+    border: 1px solid lightgray;
+}
+
+#about {
+    background-color: white;
+}
+
+#about h2 {
+    margin-bottom: 5px;
+}
+
+.about-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.about-content p {
+    flex: 1;
+}
+
+.about-content img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+#contact {
+    background-color: #eaf2ff;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+#contact h2 {
+    color: blue;
+}
+
+#contact button {
+    background-color: blue;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+}
+
+#contact button:hover {
+    background-color: darkblue;
+    cursor: pointer;
+}

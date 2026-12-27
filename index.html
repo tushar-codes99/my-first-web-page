@@ -1,0 +1,76 @@
+<HTML>
+    <HEAD>
+        <TITLE>MY PERSONAL PROFILE</TITLE>
+        <link rel="stylesheet" href="style.css">
+    </HEAD>
+
+    <body>
+
+        <header>
+            <h1>Tushar Agarwal</h1>
+            <p>First Year B.Tech Student</p>
+            <p>I am learning HTML and CSS</p>
+        </header>
+
+        <NAv>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </NAV>
+
+        <main>
+            <section id="about" class="Profile">
+            <h2>About Me</h2>
+
+            <div class="about-content">
+                <p>
+                    Hello! I am a first-year B.Tech student.I
+                    enjoy learning how websites are made, and I
+                    am currently learning the basics of HTMLand css.
+                    In my free time , I like playing Badminton and 
+                    listening to music.
+                </p>
+
+                <img src="Profile.jpeg"
+                     alt="Photograph">
+            </div>
+            </section>
+
+            <section id="skills">
+                <h2>My Skills</h2>
+
+                <ul>
+                    <li>HTML</li>
+                    <LI>CSS</LI>
+                    <LI>GITHUB</LI>
+                    <LI>PYTHON</LI>
+                    <LI>PROBLEM SOLVING</LI>
+                    <LI>SQL</LI>
+
+                </ul>
+            </section>
+
+            <SECTION ID="contact">
+                <h2>Contact Me</h2>
+
+                <form action="#" method="get">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required minlength="3">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter Your Email" required>
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age" placeholder="Enter Yor Age" min="1" max="100" required>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder-="Write Your Message" required></textarea>
+                    <button type="submit">Send</button>
+                
+                </form>
+            </SECTION>
+
+        </main>
+
+        <footer>
+            <p>© 2026 Tushar Agarwal. Made with HTML and CSS.</p>
+        </footer>
+    </body>
+</HTML>
